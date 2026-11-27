@@ -1,0 +1,7 @@
+# B5 (2026-11-27): B2 budget (8 min / 28 tool calls) with the community single-agent recipe's 240 s single-command timeout and an 80-turn
+# (LLM-call) cap. The turn cap only bounds runaway loops; the 8-minute cap still bounds each task (B2 scoring runs took 8.9-11.9 h of the 12 h).
+evaluation:
+  timeout_seconds: 240
+  max_tool_calls: 28
+  max_time_minutes: 8
+  max_turns: 80
